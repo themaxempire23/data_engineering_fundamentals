@@ -1,5 +1,6 @@
 from pathlib import Path
 import pandas as pd
+import numpy as np
 
 BRONZE = Path("path/bronze")
 SILVER = Path("path/silver")
@@ -17,5 +18,5 @@ for p in [BRONZE, SILVER, GOLD]:
         print(f"[BRONZE] wrote {out_path} with {len(df)} rows")
         return out_path
     
-    if __name__ =="main":
-        exctract_to_to_bronze()
+    if __name__ =="__main__":
+        exctract_to_bronze()
